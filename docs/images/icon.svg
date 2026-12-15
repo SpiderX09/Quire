@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eceae6"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c0392b"/>
+      <stop offset="1" stop-color="#e2533f"/>
+    </linearGradient>
+  </defs>
+  <!-- back sheet -->
+  <rect x="30" y="14" width="76" height="100" rx="7" fill="#c9c4bc" transform="rotate(6 68 64)"/>
+  <!-- shadow -->
+  <rect x="20" y="18" width="81" height="101" rx="7" fill="#000" opacity=".18"/>
+  <!-- page -->
+  <rect x="20" y="15" width="81" height="101" rx="7" fill="url(#paper)"/>
+  <!-- highlighted line -->
+  <rect x="31" y="50" width="52" height="11" rx="2" fill="#ffd400" opacity=".85"/>
+  <!-- text lines -->
+  <g fill="#77736d">
+    <rect x="33" y="35" width="34" height="5" rx="2.5"/>
+    <rect x="33" y="53" width="46" height="5" rx="2.5"/>
+    <rect x="33" y="67" width="56" height="5" rx="2.5"/>
+    <rect x="33" y="79" width="50" height="5" rx="2.5"/>
+    <rect x="33" y="91" width="40" height="5" rx="2.5"/>
+  </g>
+  <!-- bookmark ribbon -->
+  <path d="M86 8h14v38l-7-6-7 6z" fill="url(#ribbon)"/>
+  <path d="M86 8h14v4H86z" fill="#8e2a20"/>
+</svg>

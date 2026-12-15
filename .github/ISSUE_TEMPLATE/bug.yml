@@ -1,0 +1,30 @@
+name: Something is wrong
+description: Quire crashes, shows a document wrongly, or does not do what it should
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Quire version
+      description: In the menu, About Quire.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Installed from
+      options: [".deb", "Flatpak"]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Linux distribution and version
+      placeholder: Ubuntu 24.04
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Only attach a PDF if it holds nothing private. Everything here is public.

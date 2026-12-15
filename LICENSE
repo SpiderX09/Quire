@@ -1,0 +1,38 @@
+Quire License (Freeware)
+Copyright (c) 2026 SpiderX09. All rights reserved.
+
+Quire is free of charge. It is not open source.
+
+1. Use. You may install and use Quire on any number of computers, for
+   personal, educational or commercial work, at no cost.
+
+2. Sharing. You may share the unmodified installation packages exactly as
+   published at https://github.com/SpiderX09/Quire, free of
+   charge. You may not sell Quire, bundle it with something that is sold,
+   or offer it as part of a paid service.
+
+3. Restrictions. You may not modify, translate, decompile, disassemble or
+   otherwise reverse engineer Quire, or make works based on it, except
+   where applicable law expressly permits this despite this restriction.
+   You may not remove or change copyright or license notices.
+
+4. Third-party components. Quire includes components made by others
+   (among them PDFium, and in the Flatpak, Tesseract). Each is covered by
+   its own license, listed in THIRD-PARTY-NOTICES.txt, which comes with
+   Quire. Nothing in this license limits your rights under those licenses.
+
+5. Your documents. Quire works on your files on your computer. It does
+   not send your documents or information about them anywhere.
+
+6. No warranty. Quire is provided "as is", without warranty of any kind,
+   express or implied, including fitness for a particular purpose. Keep
+   copies of important documents before editing them.
+
+7. Limitation of liability. To the extent the law allows, the author is
+   not liable for any damage or loss arising from the use of, or the
+   inability to use, Quire, including lost or damaged data.
+
+8. Termination. This license ends automatically if you break its terms.
+   You must then delete all copies of Quire.
+
+By installing or using Quire you accept these terms.

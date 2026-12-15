@@ -1,0 +1,8 @@
+name: Idea
+description: Something Quire should do, or do better
+body:
+  - type: textarea
+    attributes:
+      label: What would you like Quire to do?
+    validations:
+      required: true
