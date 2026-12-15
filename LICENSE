@@ -17,9 +17,9 @@ Quire is free of charge. It is not open source.
    You may not remove or change copyright or license notices.
 
 4. Third-party components. Quire includes components made by others
-   (among them PDFium, and in the Flatpak, Tesseract). Each is covered by
-   its own license, listed in THIRD-PARTY-NOTICES.txt, which comes with
-   Quire. Nothing in this license limits your rights under those licenses.
+   (among them PDFium). Each is covered by its own license, listed in
+   THIRD-PARTY-NOTICES.txt, which comes with Quire. Nothing in this
+   license limits your rights under those licenses.
 
 5. Your documents. Quire works on your files on your computer. It does
    not send your documents or information about them anywhere.
