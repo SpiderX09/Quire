@@ -20,8 +20,8 @@
 ## What it does
 
 - **Read:** thumbnails, outline, search, zoom, tabs, and it remembers where you were
-- **Mark up:** highlight, underline, strike out, draw, shapes and arrows, sticky notes and text boxes
-- **Adjust:** move and resize what you placed, from text and drawings to notes and signatures
+- **Mark up:** highlight, underline, strike out, draw, shapes with solid or see-through fills, arrows you can bend, sticky notes and text boxes
+- **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour and line of drawings and shapes at any time
 - **Forms and signatures:** fill in forms, and sign with a drawn, typed or picture signature
 - **Pages:** rotate, delete, move, insert, add blank pages, extract, split and combine files
 - **Convert:** pages to PNG or JPEG, pictures to a new PDF
