@@ -19,15 +19,19 @@
 
 ## What it does
 
-- **Read:** thumbnails, outline, search, zoom, tabs, and it remembers where you were
+- **Read:** thumbnails, outline, clickable links with a way back, search, zoom, tabs, and it remembers where you were
 - **Mark up:** highlight, underline, strike out, draw, shapes with solid or see-through fills, arrows you can bend, sticky notes and text boxes
 - **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour and line of drawings and shapes at any time
 - **Forms and signatures:** fill in forms, and sign with a drawn, typed or picture signature
 - **Pages:** rotate, delete, move, insert, add blank pages, extract, split and combine files
 - **Convert:** pages to PNG or JPEG, pictures to a new PDF
-- Every change can be undone, and nothing touches your file until you save
+- Every change can be undone and redone, and nothing touches your file until you save
+- After a crash or power cut, Quire offers to recover what you had not saved
 
 Your documents stay on your computer: Quire does not send anything anywhere.
+While you have unsaved changes, it keeps a private copy of the document in its
+own folder, in case of a crash, and deletes it when you save or close.
+Links to the web open in your browser, and only when you click them.
 
 <p align="center">
   <img src="docs/images/pages.png" width="820" alt="Arranging pages in Quire">
