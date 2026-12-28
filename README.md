@@ -22,18 +22,20 @@
 - **Read:** thumbnails, outline, clickable links with a way back, search, zoom towards the pointer, tabs, recent files, and it remembers where you were
 - **Mark up:** highlight, underline, strike out, draw, shapes with solid or see-through fills, arrows you can bend, sticky notes and text boxes
 - **Find:** a list of all annotations, also those from other programs; a click goes there
-- **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour and line of drawings and shapes at any time
+- **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour of highlights, drawings and shapes and the width of lines at any time
 - **Forms and signatures:** fill in forms, and sign with a drawn, typed or picture signature
 - **Pages:** rotate, delete, move, insert, add blank pages, extract, split and combine files
 - **Convert:** pages to PNG or JPEG, pictures to a new PDF
 - Every change can be undone and redone, and nothing touches your file until you save
+- What you add is there in other programs too, on the screen and on paper
 - After a crash or power cut, Quire offers to recover what you had not saved
 
 Your documents stay on your computer: Quire does not send anything anywhere.
 While you have unsaved changes, it keeps a private copy of the document in its
 own folder, in case of a crash, and deletes it when you save or close.
 It remembers the documents you opened last; you can clear that list, and if
-file history is turned off in your desktop's settings, there is none.
+file history is turned off in your desktop's settings, there is none unless you
+ask Quire for it.
 Links to the web open in your browser, and only when you click them.
 
 <p align="center">
