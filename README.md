@@ -36,7 +36,9 @@ While you have unsaved changes, it keeps a private copy of the document in its
 own folder, in case of a crash, and deletes it when you save or close.
 It remembers the documents you opened last; you can clear that list, and if
 file history is turned off in your desktop's settings, there is none unless you
-ask Quire for it.
+ask Quire for it. The page where you stopped reading is remembered without the
+document's name.
+A PDF made from photos does not tell where and when they were taken.
 Links to the web open in your browser, and only when you click them.
 
 <p align="center">
@@ -84,6 +86,10 @@ flatpak uninstall io.github.SpiderX09.Quire
 Please [open an issue](https://github.com/SpiderX09/Quire/issues). For a
 problem with a particular document, say what you did and what happened; only
 attach the document if it holds nothing private.
+
+Found a security problem? Please
+[report it privately](https://github.com/SpiderX09/Quire/security/advisories/new),
+so that it can be fixed before others read about it.
 
 ## License
 
