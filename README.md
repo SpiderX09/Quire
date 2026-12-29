@@ -19,13 +19,14 @@
 
 ## What it does
 
-- **Read:** thumbnails, outline, clickable links with a way back, search, zoom towards the pointer, tabs, recent files, and it remembers where you were
+- **Read:** one page or two side by side, thumbnails, outline, clickable links with a way back, search, zoom towards the pointer, tabs, recent files, and it remembers where you were
 - **Mark up:** highlight, underline, strike out, draw, shapes with solid or see-through fills, arrows you can bend, sticky notes and text boxes
 - **Find:** a list of all annotations, also those from other programs; a click goes there
-- **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour of highlights, drawings and shapes and the width of lines at any time
-- **Forms and signatures:** fill in forms, and sign with a drawn, typed or picture signature
+- **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour of highlights, text, drawings and shapes and the width of lines at any time
+- **Forms and signatures:** fill in forms in any language, and sign with a drawn, typed or picture signature
 - **Pages:** rotate, delete, move, insert, add blank pages, extract, split and combine files
 - **Convert:** pages to PNG or JPEG, pictures to a new PDF
+- **Without a mouse:** links, forms, annotations and text selection work with the keyboard alone
 - Every change can be undone and redone, and nothing touches your file until you save
 - What you add is there in other programs too, on the screen and on paper
 - After a crash or power cut, Quire offers to recover what you had not saved
