@@ -5,71 +5,111 @@
 <h1 align="center">Quire</h1>
 
 <p align="center">
-  Read, mark up, fill in and sign PDF files on Linux.<br>
-  Fast, simple and free of charge.
+  <b>A PDF reader for Linux that lets you mark up, fill in and sign.</b><br>
+  Free of charge, no account, and your documents stay on your computer.
 </p>
 
 <p align="center">
-  <a href="https://github.com/SpiderX09/Quire/releases/latest"><b>Download</b></a>
+  <a href="#install"><b>Install</b></a> · <a href="#what-you-can-do">What you can do</a> · <a href="https://github.com/SpiderX09/Quire/releases">What is new</a>
 </p>
 
 <p align="center">
-  <img src="docs/images/reading.png" width="820" alt="Quire showing a document with page thumbnails">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.png">
+    <img src="docs/images/hero.png" width="860" alt="A page in Quire with highlighted sentences, an underlined one, a note, an arrow and typed text, and beside it the list of all these annotations">
+  </picture>
 </p>
 
-## What it does
+## What you can do
 
-- **Read:** one page or two side by side, thumbnails, outline, clickable links with a way back, search, zoom towards the pointer, tabs, recent files, and it remembers where you were
-- **Mark up:** highlight, underline, strike out, draw, shapes with solid or see-through fills, arrows you can bend, sticky notes, and text in the size and colour you choose
-- **Find:** a list of all annotations, also those from other programs; a click goes there
-- **Adjust:** move what you placed, resize text, drawings, shapes and signatures, and change the colour of highlights, text, drawings and shapes and the width of lines at any time
-- **Forms and signatures:** fill in forms in any language, and sign with a signature that you draw, type or photograph; Quire takes the paper out of the photo
-- **Pages:** rotate, delete, move, insert, add blank pages, extract, split and combine files
-- **Convert:** pages to PNG or JPEG, pictures to a new PDF, in the order you choose
-- **Without a mouse:** links, forms, annotations and text selection work with the keyboard alone
-- Every change can be undone and redone, and nothing touches your file until you save
+### Read and mark up
+
+- Highlight, underline and strike out text, draw, and add shapes, arrows, sticky notes and your own text
+- Move, resize and recolour what you added, at any time
+- See all annotations in one list, also those from other programs, and go to one with a click
+- One page or two side by side, thumbnails, outline, search, tabs, night reading, and links that work
+- Quire opens a document where you stopped reading
+
+### Fill in forms and sign
+
+<p align="center">
+  <img src="docs/images/sign.png" width="700" alt="A filled-in form for hiring a boat, with a handwritten signature">
+</p>
+
+- Fill in forms in any language: every letter you type is seen, also in other programs and on paper
+- Sign with a signature that you draw, type or photograph. From a photo Quire takes the paper away and keeps the ink
+- It is a picture of your signature, as on paper, and no digital certificate
+
+### Put pages in order
+
+<p align="center">
+  <img src="docs/images/pages.png" width="700" alt="All pages of a document side by side in Quire, two of them selected">
+</p>
+
+- Move, rotate, delete and insert pages, take some out, split a file or combine several
+- Turn pages into PNG or JPEG pictures, or pictures into a PDF, in the order you choose
+
+### And without worry
+
+- Nothing touches your file until you save, and every change can be undone
+- After a crash or a power cut, Quire offers to recover what you had not saved
 - What you add is there in other programs too, on the screen and on paper
-- After a crash or power cut, Quire offers to recover what you had not saved
+- Links, forms, annotations and text selection work with the keyboard alone
 
-Your documents stay on your computer: Quire does not send anything anywhere.
-While you have unsaved changes, it keeps a private copy of the document in its
-own folder, in case of a crash, and deletes it when you save or close.
-It remembers the documents you opened last; you can clear that list, and if
-file history is turned off in your desktop's settings, there is none unless you
-ask Quire for it. The page where you stopped reading is remembered without the
-document's name.
-A PDF made from photos does not tell where and when they were taken.
-Links to the web open in your browser, and only when you click them.
+## Your documents stay yours
 
-<p align="center">
-  <img src="docs/images/pages.png" width="820" alt="Arranging pages in Quire">
-</p>
+Quire does not send anything anywhere. Links to the web open in your browser,
+and only when you click them.
+
+- While you have unsaved changes, it keeps a private copy of the document in its own folder, in case of a crash, and deletes it when you save or close.
+- It remembers the documents you opened last. You can clear that list, and if file history is turned off in your desktop's settings, there is none unless you ask Quire for it.
+- The page where you stopped reading is remembered without the document's name.
+- Signatures that you save stay in its own folder until you delete them.
+- A PDF made from photos does not tell where and when they were taken.
 
 ## Install
 
-### Ubuntu and Debian (.deb)
+### Ubuntu and Debian
 
-Works on Ubuntu 24.04 or newer, and Debian 13 or newer. Download
+For Ubuntu 24.04 or newer, and Debian 13 or newer. Download
 `quire_<version>_amd64.deb` from the [latest release](https://github.com/SpiderX09/Quire/releases/latest), then:
 
 ```bash
 sudo apt install ./quire_*_amd64.deb
 ```
 
-### Any Linux distribution (Flatpak)
+For a new version, do the same again.
 
-Download `quire-<version>.flatpak` from the [latest release](https://github.com/SpiderX09/Quire/releases/latest), then:
+### Any other distribution, with Flatpak
 
 ```bash
-flatpak install --user ./quire-*.flatpak
+flatpak install --user https://spiderx09.github.io/Quire/quire.flatpakref
 ```
 
 The first time, this also downloads the GNOME runtime (about 450 MB) from
-Flathub, which Flatpak apps share.
+Flathub, which Flatpak apps share. New versions come with `flatpak update`.
+Each one is signed, and Flatpak refuses any that is not from here. For that it
+asks GitHub, where Quire is kept; Quire itself still goes nowhere.
 
-Updates: install the newer file from the releases page the same way.
+<details>
+<summary>You have Quire as a Flatpak already, from a downloaded file?</summary>
 
-## Uninstall
+<br>
+
+That one does not find new versions. Remove it once, then use the command
+above. Your settings and saved signatures stay.
+
+```bash
+flatpak uninstall io.github.SpiderX09.Quire
+```
+
+The `.flatpak` files on the releases page are for computers without internet.
+If Flatpak refuses one of them because it is not signed, do not turn the check
+off, as its message suggests: use the command above instead.
+
+</details>
+
+### Uninstall
 
 ```bash
 sudo apt remove quire
