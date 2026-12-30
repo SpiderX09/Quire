@@ -1,0 +1,10 @@
+[Flatpak Ref]
+Name=io.github.SpiderX09.Quire
+Branch=master
+Title=Quire
+Comment=Read, mark up, fill in and sign PDF files
+Homepage=https://github.com/SpiderX09/Quire
+IsRuntime=false
+Url=https://spiderx09.github.io/Quire/flatpak/
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+GPGKey=mDMEazTDvBYJKwYBBAHaRw8BAQdAg5UVchQWKVa4YJSrrY0hcRd26fd2p5looVrheJAdGjK0GVF1aXJlIHBhY2thZ2Ugc2lnbmluZyBrZXmIkAQTFgoAOBYhBLD2J5J+MMzqpisDGOIWXCfKuerOBQJrNMO8AhsDBQsJCAcCBhUKCQgLAgQWAgMBAh4BAheAAAoJEOIWXCfKuerOIasBANWXKDJ0TTtksg6sspHNGPCOF50XU4cY14XlEJKUVbjFAQDt+29TvMQKcnRQm7p9UTggJO62RH1hWT53mnsMrF7BBQ==
