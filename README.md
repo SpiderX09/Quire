@@ -78,7 +78,29 @@ For Ubuntu 24.04 or newer, and Debian 13 or newer. Download
 sudo apt install ./quire_*_amd64.deb
 ```
 
-For a new version, do the same again.
+New versions then come with your computer's other updates. Each one is signed,
+and one that is not from here is refused. For that the updater asks GitHub,
+where Quire is kept; Quire itself still goes nowhere.
+
+If you have version 0.9.0 or older, install the newest one by hand once more.
+
+<details>
+<summary>Switch these updates off, or on again</summary>
+
+<br>
+
+To switch them off:
+
+```bash
+sudo sed -i 's/^Enabled:.*/Enabled: no/' /etc/apt/sources.list.d/quire.sources
+```
+
+It stays that way, whatever version you install later. To switch them on again,
+use the same command with `yes` instead of `no`. You also need that after
+upgrading to a newer Ubuntu, which switches off everything that is not from
+Ubuntu itself.
+
+</details>
 
 ### Any other distribution, with Flatpak
 
